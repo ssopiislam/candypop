@@ -15,6 +15,13 @@ public class ticketBookingPlane implements ticketBookingPlanee {
     }
 
     public void showTicketInfo() {
+        double total = price + (price * 0.1);
+        double discount = 0;
+        if (total > 2000000) {
+            discount = total * 0.05;
+            total -= discount;
+            System.out.println("🎉 Anda mendapatkan diskon 5% sebesar Rp " + discount);
+        }
         System.out.println("=== Ticket Information ===");
         System.out.println("Name: " + name);
         System.out.println("Destination: " + destination);
